@@ -8,17 +8,20 @@ namespace OrthoStreamXP.Gui;
 internal sealed class AboutViewModel : ObservableObject, IPage
 {
     public const string ProjectPage = Setup.AppUpdates.Repository;
+    public const string OriginalPage = Setup.AppUpdates.OriginalProject;
     public const string DonationPage = "https://www.paypal.com/donate/?hosted_button_id=KHUJKNM8PXR7E";
     private bool _winFsp = SystemCheck.WinFspInstalled();
 
     public AboutViewModel()
     {
         OpenProject = new RelayCommand(() => Shell.Open(ProjectPage));
+        OpenOriginal = new RelayCommand(() => Shell.Open(OriginalPage));
         OpenSettingsFile = new RelayCommand(() => Shell.Reveal(SettingsDocument.DefaultPath));
         GetWinFsp = new RelayCommand(() => Shell.Open(SystemCheck.WinFspDownload));
     }
 
     public ICommand OpenProject { get; }
+    public ICommand OpenOriginal { get; }
     public ICommand OpenSettingsFile { get; }
     public ICommand GetWinFsp { get; }
 

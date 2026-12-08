@@ -11,8 +11,14 @@ namespace OrthoStreamXP.Setup;
 /// </summary>
 internal sealed class AppUpdates
 {
-    /// <summary>Where the releases are: the project's GitHub page (betas included, as the first releases are).</summary>
-    public const string Repository = "https://github.com/flysimdev/OrthoStreamXP";
+    /// <summary>
+    /// Where the releases are: this performance fork's GitHub page (betas included), so a build of the fork updates to the
+    /// fork's next build, never to an original release that would undo its changes.
+    /// </summary>
+    public const string Repository = "https://github.com/saaantiqz/OrthoStreamXP-perf";
+
+    /// <summary>The original project this fork comes from.</summary>
+    public const string OriginalProject = "https://github.com/flysimdev/OrthoStreamXP";
 
     /// <summary>For the release notes of versions whose update carries none; GitHub asks for a user agent.</summary>
     private static readonly HttpClient Http = CreateHttpClient();

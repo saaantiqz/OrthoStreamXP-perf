@@ -1,3 +1,18 @@
+# OrthoStreamXP-perf
+
+> **Unofficial performance fork of [OrthoStreamXP](https://github.com/flysimdev/OrthoStreamXP), optimized by Claude (Anthropic's AI).**
+> Tested and flown by [saaantiqz](https://github.com/saaantiqz). Not affiliated with the original project or its author.
+>
+> - **Same scenery:** every texture is byte-identical to the original's (SHA-256 checked at every stage).
+> - **About a third less CPU per texture:** a 4096 px texture builds in 376 ms instead of 562 ms.
+> - **Much less RAM on low-memory PCs:** on a 16 GB PC near EDDB, the app went from about 2.2 GB to under 1 GB in flight,
+>   and X-Plane kept about 1 GB more of itself in real RAM.
+> - **Updates come from this fork's releases**, never from the original's, which would undo these changes.
+> - Tested on one PC so far: reports from other machines are welcome.
+>
+> What was changed, why, and every measurement: [OPTIMIZATION-REPORT.md](OPTIMIZATION-REPORT.md). The rest of this page is
+> the original project's README.
+
 # OrthoStreamXP
 
 ![OrthoStreamXP: free, open-source photo scenery for X-Plane 12, streamed as you fly](docs/images/banner.jpg)
